@@ -11,9 +11,10 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D in Self-assembling Robot, The University of Sheffield, 2027 (expected)
+* M.Sc. in Robotics, The University of Sheffield, 2021
+* B.Eng. in Electrical and Electronic Engineering, Queen's University Belfast, 2020
+* B.Eng. in Electrical Engineering and Automation, Guangdong University of Technology, 2020
 
 Work experience
 ======
